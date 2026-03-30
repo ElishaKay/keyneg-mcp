@@ -13,6 +13,10 @@ KeyNeg MCP Server brings enterprise-grade sentiment analysis to Claude, ChatGPT,
 - **Offline Capable** - No external API calls, runs locally
 - **Fast** - Rust-powered inference via ONNX Runtime
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/osseni94-keyneg-mcp).
+
 ## Installation
 
 ```bash
